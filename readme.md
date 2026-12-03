@@ -1,4 +1,4 @@
-Tampere University CS, expected graduation in 2026. Interested in systems, design, clean code and photography.
+CS student at Tampere University, graduating in 2027. I build agentic tools and full-stack systems. Also interested in systems, design, clean code and photography.
 
 Portfolio: [Website](https://ahakkar.github.io)
 
